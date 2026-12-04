@@ -1,21 +1,27 @@
-# Hi 👋, I'm Muhammet Erdem Ceylan
+### Hi, I'm Erdem 👋
 
-Computer Science / Software Engineering Applicant & Developer
+Aspiring software engineer from Türkiye. I build iOS apps with SwiftUI and the serverless backends behind them.
 
----
+I'm applying to the [Information Technology (Engineer's degree)](https://www.merito.pl/english/wroclaw/our-offer/bachelors-degree/information-technology-engineers-degree) programme at [WSB Merito University Wrocław](https://www.merito.pl/english/wroclaw/).
 
-### 🚀 About Me
-- 🎓 Applying for Computer Science / Software Engineering programs in Estonia (Tartu & TalTech).
-- 💻 Passionate about software development, problem solving, and building efficient applications.
-- 📚 Currently focused on advancing my skills in [Python, HTML, CSS, JavaScript].
+### Featured project
 
----
+**[Falcı HanımAİ](https://github.com/erdem-ceylan/falci-hanim)** is a native iOS app for coffee cup, tarot and palm readings. Users photograph their coffee cup; the backend finds the shapes in the grounds and the app marks them on the photo.
 
-### 🛠️ Tech Stack & Tools
-- **Languages:** Python, HTML, CSS, JavaScript **
-- **Tools & Platforms:** Git, GitHub, VS Code, Linux
+- SwiftUI client with streaming chat, local notifications, Face ID lock and a social feed with moderation
+- Cloudflare Workers backend with D1 (SQLite), KV storage and server-side App Store purchase verification
+- Two-stage multimodal AI pipeline (vision notes first, then the reading)
+- Coming soon to the App Store in Türkiye
 
----
+### Also building
 
-### 📈 GitHub Stats
-![Erdem's GitHub Stats](https://github-readme-stats.vercel.app/api?username=erdem-ceylan&show_icons=true&theme=radial)
+- **[airdem.xyz](https://airdem.xyz)**: my own web platform on Cloudflare Workers, with accounts, an admin panel and the API for my apps
+
+### Tech I use
+
+`Swift` `SwiftUI` `JavaScript` `SQL` `Python` `HTML/CSS`
+`Cloudflare Workers` `D1` `Xcode` `Git` `Linux` `Docker`
+
+### Currently learning
+
+Data structures and algorithms, software architecture and testing.
